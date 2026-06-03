@@ -1,0 +1,7 @@
+# Local Netlify link state (contains the site id; not needed in the repo)
+.netlify/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
